@@ -1,0 +1,248 @@
+.route-view-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.route-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.btn-back {
+  background-color: transparent;
+  border: 1px solid #ddd;
+  color: #2c3e50;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+.btn-back:hover {
+  background-color: #f5f5f5;
+}
+
+.route-progress {
+  flex: 1;
+}
+
+.route-progress > span {
+  display: block;
+  color: #7f8c8d;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #27ae60;
+  transition: width 0.3s ease;
+}
+
+.route-info {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.route-meta {
+  color: #7f8c8d;
+  font-size: 0.875rem;
+}
+
+.current-step {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.step-number {
+  color: #667eea;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.item-name {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+}
+
+.location-info {
+  display: grid;
+  gap: 1rem;
+}
+
+.location-detail {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+}
+
+.location-detail .label {
+  color: #7f8c8d;
+  font-weight: 600;
+}
+
+.location-detail .value {
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+.availability-warning {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #fff3cd;
+  color: #856404;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+.navigation-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.btn-nav {
+  flex: 1;
+  padding: 1rem;
+  background-color: #f5f5f5;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.btn-nav:hover:not(:disabled) {
+  background-color: #e0e0e0;
+}
+
+.btn-nav:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-next {
+  background-color: #667eea;
+  color: white;
+}
+
+.btn-next:hover {
+  background-color: #5568d3;
+}
+
+.btn-complete {
+  flex: 1;
+  padding: 1rem;
+  background-color: #27ae60;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  color: white;
+}
+
+.btn-complete:hover {
+  background-color: #229954;
+}
+
+.items-overview {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.items-overview h3 {
+  font-size: 1.25rem;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.items-checklist {
+  list-style: none;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.checklist-item:hover {
+  background-color: #f8f9fa;
+}
+
+.checklist-item:last-child {
+  border-bottom: none;
+}
+
+.checklist-item.active {
+  background-color: #e3f2fd;
+}
+
+.checklist-item.completed {
+  opacity: 0.6;
+}
+
+.item-sequence {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background-color: #e0e0e0;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #7f8c8d;
+}
+
+.checklist-item.active .item-sequence {
+  background-color: #667eea;
+  color: white;
+}
+
+.checklist-item.completed .item-sequence {
+  background-color: #27ae60;
+  color: white;
+}
+
+.item-name-small {
+  flex: 1;
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+.item-aisle {
+  color: #7f8c8d;
+  font-size: 0.875rem;
+}
+
+.error-container {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.error-container p {
+  color: #e74c3c;
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+}

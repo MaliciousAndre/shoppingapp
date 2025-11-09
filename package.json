@@ -1,0 +1,24 @@
+{
+  "name": "shopping-assistant",
+  "version": "1.0.0",
+  "description": "In-Store Shopping Assistant - Monorepo",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "shopper-app",
+    "kiosk-app",
+    "admin-portal"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:shopper\" \"npm run dev:kiosk\" \"npm run dev:admin\"",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:shopper": "npm run dev --workspace=shopper-app",
+    "dev:kiosk": "npm run dev --workspace=kiosk-app",
+    "dev:admin": "npm run dev --workspace=admin-portal",
+    "build": "npm run build --workspaces",
+    "install:all": "npm install && npm install --workspaces"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
